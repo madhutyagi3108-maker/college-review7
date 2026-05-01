@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CollegeJaano – Real Reviews. Real Power.</title>
+  <meta name="description"
+    content="CollegeJaano is a bold, futuristic college review platform. Get real reviews, transparent ratings, and smart comparison tools to choose your college wisely." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" aria-label="CollegeJaano Home">
+        <span class="logo-icon">⚡</span> College<span class="logo-accent">Jaano</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#search-section">Search</a></li>
+        <li><a href="#reviews-section">Reviews</a></li>
+        <li><a href="#top-colleges">Top Colleges</a></li>
+        <li><a href="#why-section">Why Us</a></li>
+        <li><a href="#submit-section">Submit</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">
+          <span class="toggle-icon" id="toggleIcon">🌙</span>
+        </button>
+
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="hero" class="hero">
+    <!-- Floating background particles -->
+    <div class="hero-particles" id="heroParticles"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge animate-on-scroll">🔥 India's #1 College Review Platform</div>
+      <h1 class="hero-title animate-on-scroll">
+        College<span class="text-gradient">Jaano</span><br />
+        <span class="hero-subtitle-line">Real Reviews. Real Power.</span>
+      </h1>
+      <p class="hero-tagline animate-on-scroll">
+        Don't Choose Blind. <span class="text-gradient-alt">Choose Smart.</span>
+      </p>
+      <div class="hero-buttons animate-on-scroll">
+        <a href="#reviews-section" class="btn btn-primary btn-glow">
+          <span>Explore Colleges</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+        <a href="#submit-section" class="btn btn-outline">Submit a Review</a>
+      </div>
+      <div class="hero-stats animate-on-scroll">
+        <div class="stat-item">
+          <span class="stat-number" data-target="2500">0</span>+
+          <span class="stat-label">Colleges</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="50000">0</span>+
+          <span class="stat-label">Reviews</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="100000">0</span>+
+          <span class="stat-label">Students</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating cards -->
+    <div class="floating-elements">
+      <div class="float-card float-card-1">⭐ 4.8 Rating</div>
+      <div class="float-card float-card-2">🎓 Verified</div>
+      <div class="float-card float-card-3">🏆 Top Rated</div>
+      <div class="float-card float-card-4">💡 Smart Choice</div>
+      <div class="float-card float-card-5">🔥 Trending</div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===== SEARCH SECTION ===== -->
+  <section id="search-section" class="section search-section">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">Find Your <span class="text-gradient">Dream College</span></h2>
+      <p class="section-subtitle animate-on-scroll">Search from thousands of colleges across India</p>
+      <div class="search-wrapper animate-on-scroll">
+        <div class="search-bar">
+          <svg class="search-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2.5">
+            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.35-4.35" />
+          </svg>
+          <input type="text" id="searchInput" class="search-input" placeholder="Search your college…"
+            autocomplete="off" />
+          <button class="btn btn-search" id="searchBtn">Search</button>
+        </div>
+        <div class="search-filters">
+          <select class="filter-select" id="filterLocation">
+            <option value="">📍 Location</option>
+            <option value="delhi">Delhi</option>
+            <option value="mumbai">Mumbai</option>
+            <option value="bangalore">Bangalore</option>
+            <option value="chennai">Chennai</option>
+            <option value="kolkata">Kolkata</option>
+            <option value="pune">Pune</option>
+            <option value="hyderabad">Hyderabad</option>
+          </select>
+          <select class="filter-select" id="filterCourse">
+            <option value="">📚 Course</option>
+            <option value="engineering">Engineering</option>
+            <option value="medical">Medical</option>
+            <option value="management">Management</option>
+            <option value="arts">Arts</option>
+            <option value="science">Science</option>
+            <option value="law">Law</option>
+          </select>
+          <select class="filter-select" id="filterRating">
+            <option value="">⭐ Rating</option>
+            <option value="5">5 Stars</option>
+            <option value="4">4+ Stars</option>
+            <option value="3">3+ Stars</option>
+          </select>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COLLEGE REVIEWS SECTION ===== -->
+  <section id="reviews-section" class="section reviews-section">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">College <span class="text-gradient">Reviews</span></h2>
+      <p class="section-subtitle animate-on-scroll">Real reviews from real students — unfiltered and powerful</p>
+      <div class="cards-grid" id="reviewsGrid">
+        <!-- Cards injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TOP COLLEGES SECTION ===== -->
+  <section id="top-colleges" class="section top-colleges-section">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">Top <span class="text-gradient">Colleges</span></h2>
+      <p class="section-subtitle animate-on-scroll">The very best — ranked by students, for students</p>
+      <div class="top-grid" id="topGrid">
+        <!-- Cards injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY COLLEGEJAANO SECTION ===== -->
+  <section id="why-section" class="section why-section">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">Why <span class="text-gradient">CollegeJaano?</span></h2>
+      <p class="section-subtitle animate-on-scroll">Because your future deserves the truth.</p>
+      <div class="why-grid">
+        <div class="why-card animate-on-scroll">
+          <div class="why-icon">🛡️</div>
+          <h3>Trusted Reviews</h3>
+          <p>Every review is from a verified student. No fake, no spam — just raw truth.</p>
+        </div>
+        <div class="why-card animate-on-scroll">
+          <div class="why-icon">✅</div>
+          <h3>Verified Students</h3>
+          <p>We verify every reviewer. Only real students, real experiences, real impact.</p>
+        </div>
+        <div class="why-card animate-on-scroll">
+          <div class="why-icon">📊</div>
+          <h3>Transparent Ratings</h3>
+          <p>No hidden scores. No paid rankings. What you see is what students feel.</p>
+        </div>
+        <div class="why-card animate-on-scroll">
+          <div class="why-icon">⚔️</div>
+          <h3>Smart Comparison Tool</h3>
+          <p>Compare colleges head-to-head. Placement, fees, reviews — all in one view.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REVIEW SUBMISSION SECTION ===== -->
+  <section id="submit-section" class="section submit-section">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">Submit Your <span class="text-gradient">Review</span></h2>
+      <p class="section-subtitle animate-on-scroll">Your voice matters. Share your experience and help others.</p>
+      <form class="review-form glass-card animate-on-scroll" id="reviewForm" novalidate>
+        <div class="form-group">
+          <label for="reviewName">Your Name</label>
+          <input type="text" id="reviewName" placeholder="Enter your full name" required />
+          <span class="form-error" id="nameError"></span>
+        </div>
+        <div class="form-group">
+          <label for="reviewCollege">College Name</label>
+          <input type="text" id="reviewCollege" placeholder="Enter your college name" required />
+          <span class="form-error" id="collegeError"></span>
+        </div>
+        <div class="form-group">
+          <label>Rating</label>
+          <div class="star-rating" id="starRating">
+            <span class="star" data-value="1">★</span>
+            <span class="star" data-value="2">★</span>
+            <span class="star" data-value="3">★</span>
+            <span class="star" data-value="4">★</span>
+            <span class="star" data-value="5">★</span>
+          </div>
+          <span class="form-error" id="ratingError"></span>
+        </div>
+        <div class="form-group">
+          <label for="reviewText">Your Review</label>
+          <textarea id="reviewText" rows="5" placeholder="Share your honest experience…" required></textarea>
+          <span class="form-error" id="reviewTextError"></span>
+        </div>
+        <button type="submit" class="btn btn-primary btn-glow btn-submit">
+          <span>Submit Review</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M22 2 11 13" />
+            <path d="m22 2-7 20-4-9-9-4 20-7z" />
+          </svg>
+        </button>
+        <div class="form-success" id="formSuccess">
+          🎉 Review submitted successfully! Thank you for making CollegeJaano powerful.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3><span class="logo-icon">⚡</span> College<span class="logo-accent">Jaano</span></h3>
+          <p>Power in Every Review. The most aggressive, transparent, and student-driven college review platform in
+            India.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-icon" aria-label="Twitter">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+              </svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <circle cx="12" cy="12" r="5" />
+                <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+            </a>
+            <a href="#" class="social-icon" aria-label="YouTube">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links-group">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#search-section">Search</a></li>
+            <li><a href="#reviews-section">Reviews</a></li>
+            <li><a href="#top-colleges">Top Colleges</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Compare Tool</a></li>
+            <li><a href="#">College Rankings</a></li>
+            <li><a href="#">Career Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 CollegeJaano – Power in Every Review</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Antigravity overlay notification -->
+  <div class="antigravity-toast" id="antigravityToast">
+    🚀 Antigravity Mode <span id="antigravityStatus">Activated</span>!
+  </div>
+
+  <!-- ===== CHATBOT WIDGET ===== -->
+  <div id="chatbot-widget" class="chatbot-widget">
+    <div class="chatbot-window" id="chatbotWindow">
+      <div class="chatbot-header">
+        <span>💬 CollegeJaano Assistant</span>
+        <button class="chatbot-close" id="chatbotClose" aria-label="Close chat">✕</button>
+      </div>
+      <iframe src="https://www.chatbase.co/chatbot-iframe/zYgnWtjveuT-HTHgC55kv" width="100%"
+        style="height: 100%; border: none;" allow="microphone"></iframe>
+    </div>
+    <button class="chatbot-toggle" id="chatbotToggle" aria-label="Open chat">
+      <span class="chatbot-toggle-icon" id="chatbotToggleIcon">💬</span>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
